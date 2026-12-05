@@ -10,14 +10,12 @@ import search from './plugins/search.ts';
 
 /**
  * The address of the site, for link previews, which need absolute URLs. `SITE_URL` sets it.
- * On Vercel it is the production domain of the project.
+ * The Cloudflare build sets it as a build variable.
  */
-const siteUrl = (
-  process.env.SITE_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : 'http://localhost:5180')
-).replace(/\/$/, '');
+const siteUrl = (process.env.SITE_URL ?? 'http://localhost:5180').replace(
+  /\/$/,
+  '',
+);
 
 export default defineConfig({
   // `BASE` is the path the site is served from, such as `/silmaril/`.

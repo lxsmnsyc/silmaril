@@ -38,7 +38,7 @@ CI (`.github/workflows/ci.yml`) runs format:check, lint, build, type-check, test
   - `store/`, `solid/` runtime add-ons
   - `unplugin/` bundler plugin wrapping `compile`
 - `packages/rollup`, `packages/vite`, `packages/solid` are deprecated shims re-exporting from `silmaril`. Changesets links all four versions.
-- `examples/` demo apps, `benchmarks/`, `website/` docs site (brumate + Vite; pages in `website/docs/*.md`, deployed to Vercel).
+- `examples/` demo apps, `benchmarks/`, `website/` docs site (brumate + Vite; pages in `website/docs/*.md`, deployed to Cloudflare Workers static assets via `website/wrangler.jsonc`).
 - `docs/roadmaps/<name>/` parallel roadmaps (GOAL.md, nodes, contracts). Each has its own CLAUDE.md with rules for node agents.
 
 ## Compiler architecture
