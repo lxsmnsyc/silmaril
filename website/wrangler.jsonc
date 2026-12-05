@@ -1,12 +1,6 @@
-// Cloudflare Workers static assets. The site is fully prerendered, so the Worker has no
-// script: every request is served from `dist/client`.
+// Cloudflare Pages. The site is fully prerendered and has no Functions.
 {
   "name": "silmaril-docs",
   "compatibility_date": "2026-12-05",
-  "assets": {
-    "directory": "./dist/client",
-    // Pages are written as `<path>/index.html` and linked without a trailing slash.
-    "html_handling": "drop-trailing-slash",
-    "not_found_handling": "404-page",
-  },
+  "pages_build_output_dir": "./dist/client",
 }

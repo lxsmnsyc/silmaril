@@ -7,7 +7,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.ts",
-    "build": "vite build --outDir dist/client && vite build --ssr src/server.ts --outDir dist/server",
+    "build": "vite build --outDir dist/client && vite build --ssr src/server.ts --outDir dist/server && node scripts/flatten-pages.ts",
     "preview": "node scripts/preview.ts",
     "type-check": "brumate-tsc --noEmit",
     "check:samples": "node scripts/check-samples.ts"

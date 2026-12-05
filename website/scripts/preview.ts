@@ -18,7 +18,12 @@ const TYPES: Record<string, string> = {
 
 const http = createServer(async (request, response) => {
   const url = new URL(request.url ?? '/', 'http://localhost');
-  const candidates = [url.pathname, path.join(url.pathname, 'index.html')];
+  // Pages are `<path>.html`, and the root page is `index.html`, as Cloudflare Pages serves them.
+  const candidates = [
+    url.pathname,
+    `${url.pathname}.html`,
+    path.join(url.pathname, 'index.html'),
+  ];
   for (const candidate of candidates) {
     const file = path.join(root, path.normalize(candidate));
     if (!file.startsWith(root)) {
