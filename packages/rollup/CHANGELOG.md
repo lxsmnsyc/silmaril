@@ -1,5 +1,12 @@
 # rollup-plugin-silmaril
 
+## 0.6.0
+
+### Patch Changes
+
+- Updated dependencies [[`84d9236`](https://github.com/lxsmnsyc/silmaril/commit/84d923684392d0194e31c89841c0ec0742a6503a), [`b55cf5b`](https://github.com/lxsmnsyc/silmaril/commit/b55cf5bb1102348812053546b53948787c58b43b)]:
+  - silmaril@0.6.0
+
 ## 0.5.0
 
 ### Minor Changes
