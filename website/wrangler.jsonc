@@ -1,6 +1,0 @@
-// Cloudflare Pages. The site is fully prerendered and has no Functions.
-{
-  "name": "silmaril-docs",
-  "compatibility_date": "2026-12-05",
-  "pages_build_output_dir": "./dist/client",
-}

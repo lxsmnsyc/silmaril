@@ -46,10 +46,10 @@ $$(() => {
 
 ## Documentation
 
-- [Getting started](https://silmaril-docs.vercel.app/docs/getting-started)
-- [Bundler setup](https://silmaril-docs.vercel.app/docs/bundler-setup)
-- [API reference](https://silmaril-docs.vercel.app/docs/api)
-- [Migrating from 0.4](https://silmaril-docs.vercel.app/docs/migration)
+- [Getting started](https://silmaril-docs.pages.dev/docs/getting-started)
+- [Bundler setup](https://silmaril-docs.pages.dev/docs/bundler-setup)
+- [API reference](https://silmaril-docs.pages.dev/docs/api)
+- [Migrating from 0.4](https://silmaril-docs.pages.dev/docs/migration)
 - [Changelog](https://github.com/lxsmnsyc/silmaril/blob/main/packages/silmaril/CHANGELOG.md)
 
 The source of the website is in [`website`](https://github.com/lxsmnsyc/silmaril/tree/main/website).

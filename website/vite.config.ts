@@ -8,14 +8,11 @@ import llms from './plugins/llms.ts';
 import runtimeSize from './plugins/runtime-size.ts';
 import search from './plugins/search.ts';
 
-/**
- * The address of the site, for link previews, which need absolute URLs. `SITE_URL` sets it.
- * The Cloudflare build sets it as a build variable.
- */
-const siteUrl = (process.env.SITE_URL ?? 'http://localhost:5180').replace(
-  /\/$/,
-  '',
-);
+// Link previews need absolute URLs. `SITE_URL` overrides the production
+// domain, for a preview or another host.
+const siteUrl = (
+  process.env.SITE_URL ?? 'https://silmaril-docs.pages.dev'
+).replace(/\/$/, '');
 
 export default defineConfig({
   // `BASE` is the path the site is served from, such as `/silmaril/`.
