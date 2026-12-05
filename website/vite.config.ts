@@ -8,15 +8,10 @@ import llms from './plugins/llms.ts';
 import runtimeSize from './plugins/runtime-size.ts';
 import search from './plugins/search.ts';
 
-/**
- * The address of the site, for link previews, which need absolute URLs. `SITE_URL` sets it.
- * On Vercel it is the production domain of the project.
- */
+// Link previews need absolute URLs. `SITE_URL` overrides the production
+// domain, for a preview or another host.
 const siteUrl = (
-  process.env.SITE_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : 'http://localhost:5180')
+  process.env.SITE_URL ?? 'https://silmaril-docs.pages.dev'
 ).replace(/\/$/, '');
 
 export default defineConfig({

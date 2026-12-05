@@ -20,5 +20,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://silmaril-docs.pages.dev/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://silmaril-docs.pages.dev/:path*",
+      "permanent": true
+    }
   ]
 }

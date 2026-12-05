@@ -329,15 +329,15 @@ importers:
         specifier: 0.155.0
         version: 0.155.0
       brumate:
-        specifier: 0.5.0
-        version: 0.5.0(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
+        specifier: 0.9.0
+        version: 0.9.0(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
       silmaril:
         specifier: workspace:*
         version: link:../packages/silmaril
     devDependencies:
       '@brumate/tsc':
-        specifier: 0.1.9
-        version: 0.1.9(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
+        specifier: 0.2.0
+        version: 0.2.0(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
       '@twinkleplop/bash':
         specifier: 0.1.7
         version: 0.1.7
@@ -448,12 +448,12 @@ packages:
     resolution: {integrity: sha512-WCsemW40Cpc6gouC1SrY6PBaZ+oLRlEVY9XBvZBI7il/HyUrb2nJ505wE1MHEFyDZNnrWDEuy4jL50WVHfTTSQ==}
     engines: {node: '>=6.9.0'}
 
-  '@brumate/language-core@0.2.5':
-    resolution: {integrity: sha512-1SuybnuZphVoNInS2gh7bHkrRmPncfIkwDj+ElwwbD5wVj5SX3pDNG/EF+GKTgHKbMxVyxcZK1OPw8NSPX/U6g==}
+  '@brumate/language-core@0.3.2':
+    resolution: {integrity: sha512-ZM8DqmFhFW/v7ILJz0te9ec7KzQoAdaR8BtVQMR82qowerKXMIUqHtEJzWz9QJQXFwL5vgEVMeixSIw+i5b0Rg==}
     engines: {node: '>=22'}
 
-  '@brumate/tsc@0.1.9':
-    resolution: {integrity: sha512-2gKHR9D188KMLpOPJ6OuqYMawZ85ibCJUB3fHbUPzHmvbMRM4YQrQNuuyw/8WpL0ZCAg3zo51YUEE59H/F8rHw==}
+  '@brumate/tsc@0.2.0':
+    resolution: {integrity: sha512-W1eaP167T4SZyu7cTMwISImXaA/uBydqCiM4YQjXQJcIA6zcmBv9Du3qMYIl4oB/Msx04nsKqtCHEnC5CSoz7Q==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1492,6 +1492,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@seroval/transport@0.1.5':
+    resolution: {integrity: sha512-HaIbGf7VtAP4LWI+s8JCCDG/LNo+d40HtVKKzUWsQeDvQ3Ty979gkhUaEFu8hcozG41cok2hMJfy06jyEffUBQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      seroval: ^1.8.0
+
   '@solidjs/compiler-darwin-arm64@2.0.0':
     resolution: {integrity: sha512-pPHERRXgCcsfCsaC8sgK94uVlp4WGUcHTfMeBiAfme2amQ7vFn7dpjSD3TIVKY4jeYQTKjIKOYP0c5mqIR1LeA==}
     cpu: [arm64]
@@ -1848,15 +1854,21 @@ packages:
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
-  brumate@0.5.0:
-    resolution: {integrity: sha512-GDtaWjMYDaY6ZDkMwI914Qf8XkLefjKqPGoITv2eYC6sRDPjKE9s2C+xExtkEbzVBDZJJCfL5UMKjmEEpxRZqg==}
+  brumate@0.9.0:
+    resolution: {integrity: sha512-jQrsHw+owYGtXCqwMauR0g2iKTqsjXUmaN38Pv9iUrKtbDy+ytTEya+OOFAuNUeZXyMaEUSkfpkIOzfRVLitfw==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
+      '@opentelemetry/api': '>=1.9'
+      axe-core: '>=4.8'
       less: '>=4'
       sass: '>=1.70'
       vite: ^8.0.0
     peerDependenciesMeta:
+      '@opentelemetry/api':
+        optional: true
+      axe-core:
+        optional: true
       less:
         optional: true
       sass:
@@ -2241,21 +2253,11 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  seroval-plugins@1.7.2:
-    resolution: {integrity: sha512-ud8kMCGLHmGkW9YtVDluJtqTukSx/4YBqtmPAvAz/HxbIwhwMeZU52imxeyZ1zoAXtqBDiaLwSasbnK9DptrDg==}
-    engines: {node: '>=20'}
-    peerDependencies:
-      seroval: ^1.0
-
   seroval-plugins@1.8.0:
     resolution: {integrity: sha512-96vBb12rDvPPwdKUgWw1op3fGq8AVBFOr0IllbnM72yR5J9WWXF18cQ4g1XfDO7HCyh2dt70P3XdtyRayP8FWg==}
     engines: {node: '>=20'}
     peerDependencies:
       seroval: ^1.8.0
-
-  seroval@1.7.2:
-    resolution: {integrity: sha512-NPOYrDVbvtuTo5m9InqKE7O6wBASON46OabjyqLUGPvoXNDYp0pReuFYkqOQwGsoj1OpZVj6mIdnRRgt5O1/gQ==}
-    engines: {node: '>=20'}
 
   seroval@1.8.1:
     resolution: {integrity: sha512-7z9x1flFYfZBz+LfDkXNfm5UIhZJ/97ASaV8Q1wctoVkeqVfv+tLPsWebeMXBNw6XprvwxDE5wC5Ylqmr+iSrA==}
@@ -2659,21 +2661,25 @@ snapshots:
       '@babel/helper-validator-identifier': 7.29.7
     optional: true
 
-  '@brumate/language-core@0.2.5(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@brumate/language-core@0.3.2(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@volar/language-core': 2.4.28
-      brumate: 0.5.0(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
+      brumate: 0.9.0(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
+      - '@opentelemetry/api'
+      - axe-core
       - less
       - sass
       - vite
 
-  '@brumate/tsc@0.1.9(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@brumate/tsc@0.2.0(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
-      '@brumate/language-core': 0.2.5(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@brumate/language-core': 0.3.2(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
       '@volar/typescript': 2.4.28(typescript@6.0.3)
       typescript-api: typescript@6.0.3
     transitivePeerDependencies:
+      - '@opentelemetry/api'
+      - axe-core
       - less
       - sass
       - typescript
@@ -3327,6 +3333,10 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.65.0':
     optional: true
 
+  '@seroval/transport@0.1.5(seroval@1.8.1)':
+    dependencies:
+      seroval: 1.8.1
+
   '@solidjs/compiler-darwin-arm64@2.0.0':
     optional: true
 
@@ -3603,8 +3613,9 @@ snapshots:
       update-browserslist-db: 1.3.4(browserslist@4.29.4)
     optional: true
 
-  brumate@0.5.0(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)):
+  brumate@0.9.0(vite@8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
+      '@seroval/transport': 0.1.5(seroval@1.8.1)
       '@twinkleplop/core': 0.3.1
       '@twinkleplop/css': 0.1.7
       '@twinkleplop/theme-github': 0.2.4
@@ -3612,8 +3623,8 @@ snapshots:
       oxc-parser: 0.154.0
       postcss: 8.5.31
       postcss-selector-parser: 7.1.7
-      seroval: 1.7.2
-      seroval-plugins: 1.7.2(seroval@1.7.2)
+      seroval: 1.8.1
+      seroval-plugins: 1.8.0(seroval@1.8.1)
     optionalDependencies:
       vite: 8.3.5(@types/node@26.6.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)
 
@@ -4032,15 +4043,9 @@ snapshots:
 
   semver@7.8.5: {}
 
-  seroval-plugins@1.7.2(seroval@1.7.2):
-    dependencies:
-      seroval: 1.7.2
-
   seroval-plugins@1.8.0(seroval@1.8.1):
     dependencies:
       seroval: 1.8.1
-
-  seroval@1.7.2: {}
 
   seroval@1.8.1: {}
 
